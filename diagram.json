@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "author": "Ayush",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-esp32-devkit-v1",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-ili9341",
+      "id": "tft",
+      "top": 50,
+      "left": 200,
+      "attrs": { "rotation": "0" }
+    }
+  ],
+  "connections": [
+    [ "esp:GND.1",  "tft:GND",   "black",  [] ],
+    [ "esp:3V3",    "tft:VCC",   "red",    [] ],
+    [ "esp:GPIO23", "tft:MOSI",  "blue",   [] ],
+    [ "esp:GPIO18", "tft:SCK",   "yellow", [] ],
+    [ "esp:GPIO15", "tft:CS",    "green",  [] ],
+    [ "esp:GPIO4",  "tft:RST",   "purple", [] ],
+    [ "esp:GPIO2",  "tft:DC",    "orange", [] ],
+    [ "esp:3V3",    "tft:LED",   "red",    [] ]
+  ]
+}

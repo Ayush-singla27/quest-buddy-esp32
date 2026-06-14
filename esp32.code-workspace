@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../Desktop/esp32"
+		},
+		{
+			"name": "esp32-quest-buddy",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
